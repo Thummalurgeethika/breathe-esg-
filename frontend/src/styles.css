@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App background glow */
+.bg-grid {
+  background-image: radial-gradient(rgba(8, 193, 154, 0.20) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+

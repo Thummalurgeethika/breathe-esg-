@@ -1,0 +1,7 @@
+Employee,TransportType,From_Airport,To_Airport,DistanceKM,HotelNights,TravelDate
+Alice,FLIGHT,DEL,BOM,,,
+Bob,FLIGHT,LHR,JFK,5540,,2026-02-11
+Charlie,HOTEL,,,,"3",2026-02-08
+Dana,CAR,,,,,2026-03-01
+Eve,FLIGHT,SFO,FRA,not-a-number,,2026-03-20
+
